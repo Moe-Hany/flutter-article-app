@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
 import 'package:retrofit/retrofit.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import '../models/article.dart';
 import '../../../resources/api/dio_service.dart';
 
@@ -39,7 +40,7 @@ abstract class ArticleRepo {
 }
 
 class ArticleRepository {
-  static const String _apiKey = '452a417d644a4f2d840bcc316d21301e';
+  static String get _apiKey => dotenv.env['NEWS_API_KEY'] ?? '';
   static const String _baseUrl = 'https://newsapi.org';
   static const int _pageSize = 20;
 

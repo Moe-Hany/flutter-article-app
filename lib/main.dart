@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:get/get.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'features/app_controller.dart';
 import 'features/articles/articles_screen.dart';
 import 'features/articles/widgets/image_cache_config.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: ".env");
   ImageCacheConfig.configure();
   runApp(const MyApp());
 }

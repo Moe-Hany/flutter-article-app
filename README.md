@@ -111,11 +111,6 @@ For handling large datasets (10,000+ articles):
 - Compression for API responses
 - Offline-first architecture
 
-### 📈 **Expected Performance Gains**
-- **Memory usage**: 70% reduction with virtual scrolling
-- **Load times**: 80% faster with database caching
-- **Network calls**: 60% reduction with request batching
-- **Offline capability**: 100% functionality without internet
 
 ## Dependencies
 
@@ -163,3 +158,25 @@ lib/
 ```
 
 This architecture ensures maintainability, testability, and scalability while following Flutter and clean architecture best practices.
+
+## Environment Setup
+
+1. Copy `.env.example` to `.env`:
+   ```bash
+   cp .env.example .env
+   ```
+
+2. Edit `.env` and add your NewsAPI key:
+   ```
+   NEWS_API_KEY=your_news_api_key_here
+   ```
+
+3. Get your free API key from [NewsAPI](https://newsapi.org/register)
+
+## Getting Started
+
+1. Clone the repository
+2. Set up environment variables (see above)
+3. Run `flutter pub get` to install dependencies
+4. Run `flutter pub run build_runner build` to generate code
+5. Run the app with `flutter run`
