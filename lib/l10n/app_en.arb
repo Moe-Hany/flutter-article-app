@@ -1,0 +1,20 @@
+{
+  "appTitle": "Article App",
+  "articles": "Articles",
+  "search": "Search",
+  "retry": "Retry",
+  "tryAgain": "Try Again",
+  "loading": "Loading...",
+  "error": "Error",
+  "somethingWentWrong": "Something went wrong",
+  "failedToLoadArticles": "Failed to load articles",
+  "noInternetConnection": "No internet connection",
+  "serverError": "Server error",
+  "clientError": "Client error",
+  "unknownError": "Unknown error occurred",
+  "pullToRefresh": "Pull to refresh",
+  "loadMore": "Load more articles",
+  "quickSearch": "Quick Search:",
+  "popularTopics": "Popular Topics:",
+  "enterSearchTerm": "Enter search term..."
+}

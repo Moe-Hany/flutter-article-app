@@ -1,0 +1,16 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+ - Are all UI strings using .tr?
+
+ - Is the shared DioService used (never a new Dio instance)?
+
+ - Are logic and state kept out of views?
+
+ - Are all dependencies injected via GetX DI?
+
+ - Are use cases the only place for business logic?
+
+ - Are repositories Retrofit interfaces injected with DioService().dio?

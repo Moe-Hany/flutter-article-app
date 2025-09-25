@@ -1,0 +1,14 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+- Never write hardcoded strings. Always use .tr for translations via keys defined in [app_ar.arb](mdc:lib/l10n/app_ar.arb) & [app_en.arb](mdc:lib/l10n/app_en.arb).
+
+- Do not include comments explaining logic. Code must be self-explanatory.
+
+- Do not include logic inside views (widgets).
+
+- Use GetX for state management and navigation only.
+
+- Code must follow clean architecture with strict layer separation.

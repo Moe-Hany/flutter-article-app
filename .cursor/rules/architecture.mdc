@@ -1,0 +1,41 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+a. Model Layer (lib/features/*/models)
+DTOs only. Use @JsonSerializable, fromJson, and toJson.
+
+No logic or Flutter imports.
+
+b. Service Layer (lib/features/*/services)
+Use only the shared DioService from lib/resources/api/dio_service.dart.
+
+Do not create a new Dio instance. Inject the shared instance.
+
+Handle low-level tasks like API calls or local device interaction (e.g., Firebase, SharedPreferences).
+
+c. Repository Layer (lib/features/*/repo)
+Define @RestApi() interfaces using retrofit.
+
+Use constructor: factory RepoName(Dio dio) = _RepoName;
+
+Must use DioService().dio for all remote operations.
+
+Repository only maps data to entities or passes it to use cases.
+
+d. Use Case Layer (lib/features/*/usecase)
+Business logic only. Each use case is a class with a call() method.
+
+No Flutter, GetX, or UI dependencies.
+
+Use injected repository interfaces.
+
+e. Controller Layer (lib/features/*/*_controller.dart)
+Extend GetxController.
+
+Access use cases only (never services or repositories directly).
+
+Use reactive variables: Rx<Type>, Rxn<Type>, RxList<Type>, etc.
+
+Manage all state and flow logic (fetching, loading, error states).

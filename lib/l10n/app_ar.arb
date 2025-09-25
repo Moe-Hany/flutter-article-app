@@ -1,0 +1,20 @@
+{
+  "appTitle": "تطبيق المقالات",
+  "articles": "المقالات",
+  "search": "بحث",
+  "retry": "إعادة المحاولة",
+  "tryAgain": "حاول مرة أخرى",
+  "loading": "جاري التحميل...",
+  "error": "خطأ",
+  "somethingWentWrong": "حدث خطأ ما",
+  "failedToLoadArticles": "فشل في تحميل المقالات",
+  "noInternetConnection": "لا يوجد اتصال بالإنترنت",
+  "serverError": "خطأ في الخادم",
+  "clientError": "خطأ في العميل",
+  "unknownError": "حدث خطأ غير معروف",
+  "pullToRefresh": "اسحب للتحديث",
+  "loadMore": "تحميل المزيد من المقالات",
+  "quickSearch": "البحث السريع:",
+  "popularTopics": "المواضيع الشائعة:",
+  "enterSearchTerm": "أدخل مصطلح البحث..."
+}

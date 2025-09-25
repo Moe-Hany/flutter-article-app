@@ -1,0 +1,12 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+- All dependencies must be registered in AppController.initialize*() using Get.lazyPut() or Get.put() as appropriate.
+
+- Repositories use DioService().dio via injection.
+
+- Controllers, services, and use cases must be initialized via Get.put() or Get.lazyPut().
+
+- Inject all repos, services, usecases, controllers to [app_controller.dart](mdc:lib/features/app_controller.dart) directly
